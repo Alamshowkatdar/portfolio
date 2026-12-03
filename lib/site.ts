@@ -12,7 +12,7 @@ export const site = {
   role: "Android & systems developer",
   headline: "I turn Android phones into tools they were never meant to be.",
   intro:
-    "I build local-first software in Kotlin and Rust — gamepads, Bluetooth HID devices, QR file drops and offline billing systems. No cloud required, no account, no waiting.",
+    "I build local-first software in Kotlin and Rust — gamepads, Bluetooth HID devices, QR file drops and offline billing. No cloud, no account, no waiting.",
   githubUser: "Alamshowkatdar",
   github: "https://github.com/Alamshowkatdar",
   blog: "https://alamshowkatdar.github.io/lemoGamePad-ultimate/",
