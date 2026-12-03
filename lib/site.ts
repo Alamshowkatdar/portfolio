@@ -82,11 +82,4 @@ export const featured: {
     tag: "Android",
     accent: "#ff7a90",
   },
-  {
-    repo: "bspwm",
-    blurb:
-      "A bspwm desktop for programming and local AI. Tokyo Night palette, GPU tooling and one install script.",
-    tag: "Linux",
-    accent: "#89e051",
-  },
 ];

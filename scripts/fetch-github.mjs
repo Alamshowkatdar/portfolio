@@ -12,7 +12,7 @@
  * or have the GitHub CLI logged in (`gh auth login`).
  */
 import { execSync } from "node:child_process";
-import { writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
@@ -86,6 +86,13 @@ const repos = reposRaw
     return new Date(b.updatedAt) - new Date(a.updatedAt);
   });
 
+if (!user) {
+  throw new Error(`Could not load /users/${USERNAME}; refusing to write a snapshot.`);
+}
+if (repos.length === 0) {
+  throw new Error("No repositories returned; refusing to overwrite the snapshot.");
+}
+
 const gql = await graphql(
   `query ($login: String!) {
     user(login: $login) {
@@ -110,6 +117,12 @@ const gql = await graphql(
   }`,
   { login: USERNAME },
 );
+
+if (!gql?.user) {
+  throw new Error(
+    "GitHub GraphQL unavailable; refusing to write a snapshot without contribution data.",
+  );
+}
 
 const pinned =
   gql?.user?.pinnedItems?.nodes?.map((n) => n?.name).filter(Boolean) ?? [];
@@ -185,7 +198,20 @@ const snapshot = {
   repos,
 };
 
-writeFileSync(join(root, "data", "github.json"), JSON.stringify(snapshot, null, 2));
+const outPath = join(root, "data", "github.json");
+let output = snapshot;
+
+try {
+  const previous = JSON.parse(readFileSync(outPath, "utf8"));
+  const content = ({ generatedAt, ...rest }) => rest;
+  if (JSON.stringify(content(previous)) === JSON.stringify(content(snapshot))) {
+    output = previous;
+  }
+} catch {
+  // First run or unreadable file: write the fresh snapshot.
+}
+
+writeFileSync(outPath, `${JSON.stringify(output, null, 2)}\n`);
 console.log(
   `✔ Wrote data/github.json — ${repos.length} repos, ${days.length} contribution days, ${pinned.length} pinned.`,
 );

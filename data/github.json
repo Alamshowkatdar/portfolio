@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T05:14:48.054Z",
+  "generatedAt": "2026-12-03T06:21:46.658Z",
   "user": {
     "login": "Alamshowkatdar",
     "name": "Alam Showkat",
@@ -9,14 +9,14 @@
     "location": null,
     "followers": 0,
     "following": 0,
-    "publicRepos": 10
+    "publicRepos": 9
   },
   "stats": {
-    "totalContributions": 175,
-    "commits": 155,
+    "totalContributions": 178,
+    "commits": 159,
     "pullRequests": 9,
     "issues": 0,
-    "currentStreak": 0,
+    "currentStreak": 3,
     "longestStreak": 7
   },
   "languages": [
@@ -25,15 +25,11 @@
       "count": 6
     },
     {
+      "name": "TypeScript",
+      "count": 1
+    },
+    {
       "name": "Rust",
-      "count": 1
-    },
-    {
-      "name": "HTML",
-      "count": 1
-    },
-    {
-      "name": "Shell",
       "count": 1
     }
   ],
@@ -1381,7 +1377,7 @@
     },
     {
       "date": "2026-10-31",
-      "count": 19
+      "count": 17
     },
     {
       "date": "2026-11-01",
@@ -1389,7 +1385,7 @@
     },
     {
       "date": "2026-11-02",
-      "count": 8
+      "count": 4
     },
     {
       "date": "2026-11-03",
@@ -1481,7 +1477,7 @@
     },
     {
       "date": "2026-11-25",
-      "count": 14
+      "count": 13
     },
     {
       "date": "2026-11-26",
@@ -1513,7 +1509,7 @@
     },
     {
       "date": "2026-12-03",
-      "count": 0
+      "count": 10
     }
   ],
   "repos": [
@@ -1551,6 +1547,34 @@
       "fork": false
     },
     {
+      "name": "Alamshowkatdar",
+      "description": "GitHub profile README for Alam Showkat — lemoGamePad ultimate and other projects",
+      "url": "https://github.com/Alamshowkatdar/Alamshowkatdar",
+      "homepage": "https://alamshowkatdar.github.io/lemoGamePad-ultimate/",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "updatedAt": "2026-12-03T06:13:35Z",
+      "createdAt": "2026-11-25T16:49:33Z",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "portfolio",
+      "description": "Personal portfolio — bento grid, 3D particle hero and GitHub-powered project index. Built with Next.js.",
+      "url": "https://github.com/Alamshowkatdar/portfolio",
+      "homepage": null,
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "updatedAt": "2026-12-03T06:13:22Z",
+      "createdAt": "2026-12-03T05:39:30Z",
+      "archived": false,
+      "fork": false
+    },
+    {
       "name": "lemo-qrdrop",
       "description": null,
       "url": "https://github.com/Alamshowkatdar/lemo-qrdrop",
@@ -1561,34 +1585,6 @@
       "topics": [],
       "updatedAt": "2026-12-02T13:10:48Z",
       "createdAt": "2026-12-02T10:54:44Z",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "Alamshowkatdar.github.io",
-      "description": "Alam Showkat's project portfolio",
-      "url": "https://github.com/Alamshowkatdar/Alamshowkatdar.github.io",
-      "homepage": null,
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "updatedAt": "2026-11-25T16:55:04Z",
-      "createdAt": "2026-10-31T16:46:23Z",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "Alamshowkatdar",
-      "description": "GitHub profile README for Alam Showkat — lemoGamePad ultimate and other projects",
-      "url": "https://github.com/Alamshowkatdar/Alamshowkatdar",
-      "homepage": "https://alamshowkatdar.github.io/lemoGamePad-ultimate/",
-      "language": null,
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "updatedAt": "2026-11-25T16:50:18Z",
-      "createdAt": "2026-11-25T16:49:33Z",
       "archived": false,
       "fork": false
     },
@@ -1636,20 +1632,6 @@
       "topics": [],
       "updatedAt": "2026-11-03T10:08:07Z",
       "createdAt": "2026-11-03T09:42:39Z",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "bspwm",
-      "description": null,
-      "url": "https://github.com/Alamshowkatdar/bspwm",
-      "homepage": null,
-      "language": "Shell",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "updatedAt": "2026-11-01T23:59:32Z",
-      "createdAt": "2026-11-01T23:51:54Z",
       "archived": false,
       "fork": false
     },

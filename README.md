@@ -34,15 +34,22 @@ Open <http://localhost:3000>.
 ## Refresh the GitHub snapshot
 
 The site never calls the GitHub API at runtime. It reads
-`data/github.json`, which is committed to the repo. Refresh it whenever you
-want the portfolio to reflect new repos, stars or contributions:
+`data/github.json`, which is committed to the repo.
+
+A GitHub Action (`.github/workflows/refresh-github.yml`) refreshes the snapshot
+every 6 hours and commits it only when something changed. You can also run it
+on demand from **Actions → Refresh GitHub data → Run workflow**. For the commit
+to update the live site, connect the repository in Vercel under
+**Settings → Git**; Vercel then rebuilds on every push.
+
+To refresh locally:
 
 ```bash
 npm run fetch:github
 ```
 
-Auth is optional but recommended (raises rate limits and enables the
-contribution calendar + pinned repos):
+Auth is required for the contribution calendar and pinned repos. Use a token,
+or the GitHub CLI:
 
 ```bash
 GITHUB_TOKEN=ghp_xxx npm run fetch:github
@@ -57,6 +64,10 @@ npm run fetch:github
 2. In Vercel: **Add New → Project → Import** the repo.
 3. Framework preset is detected automatically (**Next.js**). No build tweaks.
 4. Deploy. Add your custom domain under **Settings → Domains**.
+
+If Vercel cannot connect the repository, install the Vercel GitHub App for that
+account and grant it access to the repo, then use **Settings → Git → Connect
+Git Repository** in the project.
 
 The canonical URL defaults to `https://alam-showkat.vercel.app`. When you move to
 a custom domain, set `NEXT_PUBLIC_SITE_URL` and redeploy:
