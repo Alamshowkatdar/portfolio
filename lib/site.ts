@@ -1,3 +1,14 @@
+/**
+ * Prefer an explicit NEXT_PUBLIC_SITE_URL (custom domain), then fall back to
+ * the production hostname Vercel injects at build time, then a local default.
+ */
+const vercelHost =
+  process.env.VERCEL_PROJECT_PRODUCTION_URL ?? process.env.VERCEL_URL;
+
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  (vercelHost ? `https://${vercelHost}` : "https://alam-showkat.vercel.app");
+
 export const site = {
   name: "Alam Showkat",
   firstName: "Alam",
@@ -10,7 +21,7 @@ export const site = {
   github: "https://github.com/Alamshowkatdar",
   blog: "https://alamshowkatdar.github.io/lemoGamePad-ultimate/",
   email: null as string | null,
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://alam-showkat.vercel.app",
+  url: siteUrl,
   principles: [
     {
       title: "Local-first by default",
