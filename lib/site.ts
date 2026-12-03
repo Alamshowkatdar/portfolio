@@ -1,13 +1,9 @@
 /**
- * Prefer an explicit NEXT_PUBLIC_SITE_URL (custom domain), then fall back to
- * the production hostname Vercel injects at build time, then a local default.
+ * The canonical production URL. Override with NEXT_PUBLIC_SITE_URL when a
+ * custom domain is added; otherwise the Vercel domain is the source of truth.
  */
-const vercelHost =
-  process.env.VERCEL_PROJECT_PRODUCTION_URL ?? process.env.VERCEL_URL;
-
 const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ||
-  (vercelHost ? `https://${vercelHost}` : "https://alam-showkat.vercel.app");
+  process.env.NEXT_PUBLIC_SITE_URL || "https://alam-showkat.vercel.app";
 
 export const site = {
   name: "Alam Showkat",

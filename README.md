@@ -3,7 +3,7 @@
 A bento-grid portfolio with a live 3D particle sphere, a GitHub-powered project
 index, contribution heatmap and a ⌘K command palette.
 
-**Live:** <https://portfolio-navy-zeta-pnjh2sc9tf.vercel.app>
+**Live:** <https://alam-showkat.vercel.app>
 
 Built with **Next.js 15**, **Tailwind CSS** and zero UI libraries.
 
@@ -58,15 +58,12 @@ npm run fetch:github
 3. Framework preset is detected automatically (**Next.js**). No build tweaks.
 4. Deploy. Add your custom domain under **Settings → Domains**.
 
-The canonical URL is detected automatically from Vercel's
-`VERCEL_PROJECT_PRODUCTION_URL`. Only set `NEXT_PUBLIC_SITE_URL` when you use a
-custom domain:
+The canonical URL defaults to `https://alam-showkat.vercel.app`. When you move to
+a custom domain, set `NEXT_PUBLIC_SITE_URL` and redeploy:
 
 ```
 NEXT_PUBLIC_SITE_URL=https://your-domain.com
 ```
-
-Redeploy after adding it so the canonical/OG tags pick it up.
 
 The free Hobby plan covers a personal portfolio. Keep the site personal /
 non-commercial, or move to Pro if it becomes a business storefront.
