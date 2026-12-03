@@ -83,6 +83,26 @@ from the refresh workflow.
 The free Hobby plan covers a personal portfolio. Keep the site personal /
 non-commercial, or move to Pro if it becomes a business storefront.
 
+## Get found on Google
+
+The technical side is already in place: `robots.txt` allows crawling, `sitemap.xml`
+lists the homepage, the page has a canonical URL, and the layout emits
+`Person` / `ProfilePage` structured data with `sameAs` links to GitHub and
+lemoGamePad.
+
+1. Open <https://search.google.com/search-console> → **Add property** →
+   **URL prefix** → `https://alam-showkat.vercel.app/`.
+2. Choose **HTML tag** verification, copy the `content` value.
+3. Add it in Vercel under **Settings → Environment Variables** as
+   `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION`, then redeploy. The meta tag renders
+   automatically.
+4. Back in Search Console, verify, then open **Sitemaps** and submit
+   `sitemap.xml`.
+5. Use **URL Inspection** on the homepage and click **Request indexing**.
+
+Indexing usually takes a few days to a few weeks. Backlinks from your GitHub
+profile, repo pages and project sites help Google connect the name to the site.
+
 ## Customise
 
 | What | Where |

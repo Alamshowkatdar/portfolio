@@ -22,6 +22,48 @@ const mono = JetBrains_Mono({
 });
 
 const title = `${site.name} — ${site.role}`;
+const googleVerification = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION;
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": `${site.url}/#website`,
+      url: site.url,
+      name: site.name,
+      description: site.intro,
+      inLanguage: "en",
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": `${site.url}/#profile`,
+      url: site.url,
+      name: title,
+      isPartOf: { "@id": `${site.url}/#website` },
+      mainEntity: { "@id": `${site.url}/#person` },
+    },
+    {
+      "@type": "Person",
+      "@id": `${site.url}/#person`,
+      name: site.name,
+      url: site.url,
+      image: `${site.url}/opengraph-image`,
+      jobTitle: site.role,
+      description: site.intro,
+      mainEntityOfPage: { "@id": `${site.url}/#profile` },
+      sameAs: [site.github, site.blog],
+      knowsAbout: [
+        "Android development",
+        "Kotlin",
+        "Rust",
+        "Bluetooth HID",
+        "local-first software",
+        "offline-first apps",
+      ],
+    },
+  ],
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -58,6 +100,7 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  verification: googleVerification ? { google: googleVerification } : undefined,
 };
 
 export const viewport: Viewport = {
@@ -88,6 +131,10 @@ export default function RootLayout({
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: bootScript }} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+        />
       </head>
       <body className="min-h-dvh font-sans noise antialiased">
         <a
