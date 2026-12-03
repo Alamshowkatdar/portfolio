@@ -76,6 +76,10 @@ a custom domain, set `NEXT_PUBLIC_SITE_URL` and redeploy:
 NEXT_PUBLIC_SITE_URL=https://your-domain.com
 ```
 
+This repository is connected to Vercel on the `main` branch, so every push
+deploys to production automatically — including the hourly snapshot commits
+from the refresh workflow.
+
 The free Hobby plan covers a personal portfolio. Keep the site personal /
 non-commercial, or move to Pro if it becomes a business storefront.
 
