@@ -181,7 +181,10 @@ export function Projects({ projects }: { projects: Project[] }) {
                   <GitFork className="h-3 w-3" />
                   {project.forks}
                 </span>
-                <span className="ml-auto text-muted/60">
+                <span
+                  className="ml-auto text-muted/60"
+                  suppressHydrationWarning
+                >
                   {timeAgo(project.updatedAt)}
                 </span>
               </div>
