@@ -37,7 +37,7 @@ The site never calls the GitHub API at runtime. It reads
 `data/github.json`, which is committed to the repo.
 
 A GitHub Action (`.github/workflows/refresh-github.yml`) refreshes the snapshot
-every 6 hours and commits it only when something changed. You can also run it
+every hour and commits it only when something changed. You can also run it
 on demand from **Actions → Refresh GitHub data → Run workflow**. For the commit
 to update the live site, connect the repository in Vercel under
 **Settings → Git**; Vercel then rebuilds on every push.
