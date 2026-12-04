@@ -57,7 +57,8 @@ function IdentityCard() {
         </div>
       </div>
 
-      <p className="mt-5 text-sm leading-relaxed text-muted">{user.bio}</p>
+      <p className="mt-5 text-sm leading-relaxed text-muted">{site.about}</p>
+      <p className="mt-3 text-xs leading-relaxed text-muted/80">{user.bio}</p>
 
       <div className="mt-auto flex items-center gap-2 pt-5">
         <a

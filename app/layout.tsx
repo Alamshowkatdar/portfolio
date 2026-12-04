@@ -40,6 +40,7 @@ const structuredData = {
       "@id": `${site.url}/#profile`,
       url: site.url,
       name: title,
+      description: site.about,
       isPartOf: { "@id": `${site.url}/#website` },
       mainEntity: { "@id": `${site.url}/#person` },
     },
@@ -47,10 +48,11 @@ const structuredData = {
       "@type": "Person",
       "@id": `${site.url}/#person`,
       name: site.name,
+      alternateName: site.handle,
       url: site.url,
       image: `${site.url}/opengraph-image`,
       jobTitle: site.role,
-      description: site.intro,
+      description: site.about,
       mainEntityOfPage: { "@id": `${site.url}/#profile` },
       sameAs: [site.github, site.blog],
       knowsAbout: [
@@ -60,7 +62,22 @@ const structuredData = {
         "Bluetooth HID",
         "local-first software",
         "offline-first apps",
+        "Tauri",
+        "Jetpack Compose",
       ],
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${site.url}/#faq`,
+      url: `${site.url}/#faq`,
+      mainEntity: site.faqs.map((faq) => ({
+        "@type": "Question",
+        name: faq.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: faq.answer,
+        },
+      })),
     },
   ],
 };

@@ -34,7 +34,7 @@ export function Footer() {
 
           <div className="relative">
             <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-accent">
-              04 — Contact
+              05 — Contact
             </p>
             <h2 className="mt-4 max-w-3xl text-balance font-display text-4xl font-semibold leading-[1.02] tracking-[-0.03em] sm:text-6xl">
               Let&apos;s build something{" "}

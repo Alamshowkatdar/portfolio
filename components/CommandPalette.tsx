@@ -45,6 +45,7 @@ export function CommandPalette() {
       { id: "nav-about", label: "About & stats", group: "Go to", hint: "#about", icon: <Layers className="h-4 w-4" />, run: () => { go("#about"); setOpen(false); } },
       { id: "nav-work", label: "Selected work", group: "Go to", hint: "#work", icon: <Terminal className="h-4 w-4" />, run: () => { go("#work"); setOpen(false); } },
       { id: "nav-stack", label: "Stack & principles", group: "Go to", hint: "#stack", icon: <Layers className="h-4 w-4" />, run: () => { go("#stack"); setOpen(false); } },
+      { id: "nav-faq", label: "FAQ", group: "Go to", hint: "#faq", icon: <Search className="h-4 w-4" />, run: () => { go("#faq"); setOpen(false); } },
       { id: "nav-contact", label: "Contact", group: "Go to", hint: "#contact", icon: <Mail className="h-4 w-4" />, run: () => { go("#contact"); setOpen(false); } },
     ];
 

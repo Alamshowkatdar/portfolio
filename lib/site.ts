@@ -9,10 +9,13 @@ export const site = {
   name: "Alam Showkat",
   firstName: "Alam",
   initials: "AS",
+  handle: "Alamshowkatdar",
   role: "Android & systems developer",
   headline: "I turn Android phones into tools they were never meant to be.",
   intro:
     "I build local-first software in Kotlin and Rust — gamepads, Bluetooth HID devices, QR file drops and offline billing. No cloud, no account, no waiting.",
+  about:
+    "Alam Showkat is an Android and systems developer who builds local-first, open-source software. He focuses on Kotlin and Rust projects that make devices work together without cloud accounts, including lemoGamePad ultimate, lemo-qrdrop, BlueKit, and offline billing apps.",
   githubUser: "Alamshowkatdar",
   github: "https://github.com/Alamshowkatdar",
   blog: "https://alamshowkatdar.github.io/lemoGamePad-ultimate/",
@@ -30,6 +33,28 @@ export const site = {
     {
       title: "Small, sharp tools",
       body: "Kotlin for Android, Rust for the engine room, and no dependency I cannot explain.",
+    },
+  ],
+  faqs: [
+    {
+      question: "Who is Alam Showkat?",
+      answer:
+        "Alam Showkat is an Android and systems developer who builds local-first, open-source software. He is known for projects like lemoGamePad ultimate, lemo-qrdrop, BlueKit, and MyBillingApp.",
+    },
+    {
+      question: "What does Alam Showkat build?",
+      answer:
+        "He builds practical tools in Kotlin and Rust, especially Android apps and systems software that work offline or over local connections. His projects include Android-to-PC gamepads, Bluetooth HID utilities, QR-based file transfer, and offline GST billing.",
+    },
+    {
+      question: "What is lemoGamePad ultimate?",
+      answer:
+        "lemoGamePad ultimate is an open-source project by Alam Showkat that turns an Android phone into a wireless gamepad for Windows and Linux PCs. It supports Wi-Fi, Bluetooth HID/PAN, USB, QR pairing, and up to 8 phones.",
+    },
+    {
+      question: "Where can I find Alam Showkat's projects?",
+      answer:
+        "You can find his projects on GitHub at github.com/Alamshowkatdar and on his portfolio at alam-showkat.vercel.app. The lemoGamePad ultimate project site is at alamshowkatdar.github.io/lemoGamePad-ultimate/.",
     },
   ],
 } as const;

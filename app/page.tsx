@@ -1,5 +1,6 @@
 import { Bento } from "@/components/Bento";
 import { CommandPalette } from "@/components/CommandPalette";
+import { Faq } from "@/components/Faq";
 import { Footer } from "@/components/Footer";
 import { Hero } from "@/components/Hero";
 import { Nav } from "@/components/Nav";
@@ -16,6 +17,7 @@ export default function Home() {
         <Bento />
         <Projects projects={projects} />
         <Stack />
+        <Faq />
         <Footer />
       </main>
       <CommandPalette />

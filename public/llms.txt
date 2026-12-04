@@ -1,0 +1,26 @@
+# Alam Showkat
+
+> Android and systems developer building local-first, open-source software in Kotlin and Rust.
+
+## About
+- Name: Alam Showkat
+- Handle: Alamshowkatdar
+- Role: Android & systems developer
+- Website: https://alam-showkat.vercel.app/
+- GitHub: https://github.com/Alamshowkatdar
+- lemoGamePad site: https://alamshowkatdar.github.io/lemoGamePad-ultimate/
+
+## What I build
+I build local-first software in Kotlin and Rust — gamepads, Bluetooth HID devices, QR file drops and offline billing. No cloud, no account, no waiting.
+
+## Featured projects
+- lemoGamePad-ultimate: Turn an Android phone into a wireless gamepad for Windows and Linux. Wi-Fi, Bluetooth HID or USB, QR pairing, PC screen preview, up to 8 phones. https://github.com/Alamshowkatdar/lemoGamePad-ultimate
+- lemo-qrdrop: Scan a QR code to move files between your PC and any nearby device. The phone needs no app — just a browser. Tauri 2, Rust, React. https://github.com/Alamshowkatdar/lemo-qrdrop
+- bluekit: One phone becomes a Bluetooth keyboard, trackpad, gamepad and media remote. No companion app on the host device. https://github.com/Alamshowkatdar/bluekit
+- MybillingApp-v2: Offline-first GST billing, inventory and payroll for Android. Room database, on-device bill OCR, built for real factory floors. https://github.com/Alamshowkatdar/MybillingApp-v2
+- igi2-mobile: Project I.G.I. 2 on Android in a single APK — a native Compose launcher with the engine embedded. Unofficial fan project. https://github.com/Alamshowkatdar/igi2-mobile
+
+## Principles
+- Local-first by default: Your data stays on your machine. Offline is the normal case, not an error state.
+- One install, zero friction: Scan a QR, open one APK, press a button. If setup needs a manual, it is not done.
+- Small, sharp tools: Kotlin for Android, Rust for the engine room, and no dependency I cannot explain.
