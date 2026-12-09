@@ -15,7 +15,7 @@ export const site = {
   intro:
     "I build local-first software in Kotlin and Rust — gamepads, Bluetooth HID devices, QR file drops and offline billing. No cloud, no account, no waiting.",
   about:
-    "Alam Showkat is an Android and systems developer who builds local-first, open-source software. He focuses on Kotlin and Rust projects that make devices work together without cloud accounts, including lemoGamePad ultimate, lemo-qrdrop, BlueKit, and offline billing apps.",
+    "Alam Showkat (also known as Alamshowkatdar) is an Android and systems developer who builds local-first, open-source software. He focuses on Kotlin and Rust projects that make devices work together without cloud accounts, including lemoGamePad ultimate, lemo-qrdrop, BlueKit, and offline billing apps.",
   githubUser: "Alamshowkatdar",
   github: "https://github.com/Alamshowkatdar",
   blog: "https://alamshowkatdar.github.io/lemoGamePad-ultimate/",

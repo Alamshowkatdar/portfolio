@@ -44,6 +44,9 @@ export function Hero() {
             <p className="mt-6 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
               {site.intro}
             </p>
+            <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.14em] text-muted/80">
+              Alam Showkat · Alamshowkatdar
+            </p>
           </Reveal>
 
           <Reveal delay={220}>
