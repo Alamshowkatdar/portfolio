@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-09T14:18:50.544Z",
+  "generatedAt": "2026-12-10T05:30:05.614Z",
   "user": {
     "login": "Alamshowkatdar",
     "name": "Alam Showkat",
-    "bio": "Building lemoGamePad ultimate: turn an Android phone into a gamepad for Windows and Linux PCs. Open source, local-first.",
+    "bio": "Alam Showkat (Alamshowkatdar). Building local-first Android & systems tools like lemoGamePad ultimate. Open source.",
     "avatar": "https://avatars.githubusercontent.com/u/70095049?v=4",
-    "blog": "https://alamshowkatdar.github.io/lemoGamePad-ultimate/",
+    "blog": "https://alam-showkat.vercel.app",
     "location": null,
     "followers": 0,
     "following": 0,
     "publicRepos": 9
   },
   "stats": {
-    "totalContributions": 185,
-    "commits": 167,
+    "totalContributions": 188,
+    "commits": 170,
     "pullRequests": 9,
     "issues": 0,
     "currentStreak": 0,
@@ -25,11 +25,11 @@
       "count": 6
     },
     {
-      "name": "Rust",
+      "name": "TypeScript",
       "count": 1
     },
     {
-      "name": "TypeScript",
+      "name": "Rust",
       "count": 1
     }
   ],
@@ -1505,13 +1505,17 @@
     },
     {
       "date": "2026-12-09",
+      "count": 3
+    },
+    {
+      "date": "2026-12-10",
       "count": 0
     }
   ],
   "repos": [
     {
       "name": "lemoGamePad-ultimate",
-      "description": "Turn an Android phone into a wireless gamepad for Windows and Linux PCs, or use it as a Bluetooth gamepad for Android games. Wi-Fi, Bluetooth PAN/HID or USB, QR pairing, PC screen preview, up to 8 phones. by Alam showkat",
+      "description": "Turn an Android phone into a wireless gamepad for Windows and Linux PCs, or a Bluetooth gamepad for Android. Wi-Fi, Bluetooth HID/PAN or USB, QR pairing, PC screen preview. By Alam Showkat.",
       "url": "https://github.com/Alamshowkatdar/lemoGamePad-ultimate",
       "homepage": "https://alamshowkatdar.github.io/lemoGamePad-ultimate/",
       "language": "Kotlin",
@@ -1537,22 +1541,22 @@
         "windows",
         "xinput"
       ],
-      "updatedAt": "2026-12-06T14:03:01Z",
+      "updatedAt": "2026-12-09T16:37:21Z",
       "createdAt": "2026-10-28T22:50:05Z",
       "archived": false,
       "fork": false
     },
     {
-      "name": "lemo-qrdrop",
-      "description": null,
-      "url": "https://github.com/Alamshowkatdar/lemo-qrdrop",
-      "homepage": null,
-      "language": "Rust",
+      "name": "Alamshowkatdar",
+      "description": "GitHub profile README for Alam Showkat — lemoGamePad ultimate and other projects",
+      "url": "https://github.com/Alamshowkatdar/Alamshowkatdar",
+      "homepage": "https://alamshowkatdar.github.io/lemoGamePad-ultimate/",
+      "language": null,
       "stars": 0,
       "forks": 0,
       "topics": [],
-      "updatedAt": "2026-12-09T04:14:30Z",
-      "createdAt": "2026-12-02T10:54:44Z",
+      "updatedAt": "2026-12-09T16:36:09Z",
+      "createdAt": "2026-11-25T16:49:33Z",
       "archived": false,
       "fork": false
     },
@@ -1573,22 +1577,22 @@
         "typescript",
         "vercel"
       ],
-      "updatedAt": "2026-12-09T01:40:40Z",
+      "updatedAt": "2026-12-09T16:35:08Z",
       "createdAt": "2026-12-03T05:39:30Z",
       "archived": false,
       "fork": false
     },
     {
-      "name": "Alamshowkatdar",
-      "description": "GitHub profile README for Alam Showkat — lemoGamePad ultimate and other projects",
-      "url": "https://github.com/Alamshowkatdar/Alamshowkatdar",
-      "homepage": "https://alamshowkatdar.github.io/lemoGamePad-ultimate/",
-      "language": null,
+      "name": "lemo-qrdrop",
+      "description": null,
+      "url": "https://github.com/Alamshowkatdar/lemo-qrdrop",
+      "homepage": null,
+      "language": "Rust",
       "stars": 0,
       "forks": 0,
       "topics": [],
-      "updatedAt": "2026-12-08T14:07:39Z",
-      "createdAt": "2026-11-25T16:49:33Z",
+      "updatedAt": "2026-12-09T04:14:30Z",
+      "createdAt": "2026-12-02T10:54:44Z",
       "archived": false,
       "fork": false
     },
